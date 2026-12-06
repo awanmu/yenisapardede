@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dashboard Pengeluaran November 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF1F8;--card:#fff;--ink:#1B2440;--mut:#6A7494;--line:#E1E6F2;--acc:#3D4FD6;--soft:#E8EBFB;--ok:#17A673;--warn:#E8503A;--sun:#F5B301;--hero1:#2A3AB8;--hero2:#4A3FD0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1224;--card:#171C34;--ink:#EAEEFF;--mut:#97A0C4;--line:#262D4D;--acc:#8C9BFF;--soft:#222850;--ok:#3DD598;--warn:#FF7B66;--sun:#FFC83D;--hero1:#1B2370;--hero2:#2F2A9E}}
+:root[data-theme="dark"]{--bg:#0E1224;--card:#171C34;--ink:#EAEEFF;--mut:#97A0C4;--line:#262D4D;--acc:#8C9BFF;--soft:#222850;--ok:#3DD598;--warn:#FF7B66;--sun:#FFC83D;--hero1:#1B2370;--hero2:#2F2A9E}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.55 'Plus Jakarta Sans',system-ui,sans-serif}
+main{max-width:920px;margin:0 auto;padding:16px 16px 48px}
+h1{font-size:26px;font-weight:800;margin:0;letter-spacing:-.02em}h2{font-size:17px;font-weight:800;margin:0 0 2px;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 14px;font-size:14px}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;border-radius:24px;padding:22px;margin-bottom:16px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.hero h1{color:#fff}.hero .sub{color:#C9CFFF;margin:2px 0 14px}
+.ring{position:relative;width:170px;height:170px}.ring svg{transform:rotate(-90deg)}
+.ring div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.ring b{font-size:26px;font-weight:800;line-height:1.1}.ring small{font-size:12px;color:#C9CFFF}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stats div{background:rgba(255,255,255,.12);border-radius:14px;padding:10px 12px}
+.stats small{display:block;font-size:12px;color:#C9CFFF}.stats b{font-size:17px;font-weight:800}
+.hero label{display:block;font-size:12px;color:#C9CFFF;margin-top:12px}
+.hero input{font:inherit;font-weight:600;width:100%;max-width:210px;padding:8px 12px;border:0;border-radius:10px;background:#fff;color:#1B2440}
+.card{background:var(--card);border-radius:20px;padding:18px;margin-bottom:16px;box-shadow:0 1px 0 var(--line)}
+.menu{display:grid;grid-template-columns:40px minmax(80px,26%) 1fr auto;gap:10px;align-items:center;padding:8px 0}
+.em{width:40px;height:40px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:21px}
+.menu b{font-weight:600}.mb{height:14px;background:var(--soft);border-radius:8px;overflow:hidden}
+.mb i{display:block;height:100%;border-radius:8px;background:var(--acc)}.menu:first-of-type .mb i{background:var(--sun)}
+.menu span{font-size:13px;color:var(--mut);text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto}.days{display:flex;align-items:flex-end;gap:5px;height:180px;min-width:580px;position:relative;border-bottom:1px solid var(--line)}
+.days div.d{flex:1;background:var(--acc);border-radius:6px 6px 0 0;min-height:3px}.days div.o{background:var(--warn)}
+.lim{position:absolute;left:0;right:0;border-top:2px dashed var(--warn)}
+.lab{display:flex;gap:5px;min-width:580px;font-size:10px;color:var(--mut)}.lab span{flex:1;text-align:center}
+.stack{display:flex;height:22px;border-radius:11px;overflow:hidden;margin:6px 0 12px}
+.leg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px 18px}
+.leg div{display:flex;align-items:center;gap:8px;font-size:14px}.leg i{width:12px;height:12px;border-radius:4px;flex:none}.leg span{margin-left:auto;color:var(--mut)}
+.ins{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.ins li{background:var(--soft);border-radius:14px;padding:12px 14px;font-size:14px}
+.note{font-size:13px;color:var(--mut);margin:10px 0 0}.bad{color:var(--warn)}
+@media(max-width:560px){.hero{grid-template-columns:1fr;justify-items:center;text-align:center}.hero>div:last-child{width:100%;text-align:left}.menu{grid-template-columns:40px 1fr auto}.menu .mb{grid-column:2/4;grid-row:2}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<div class="ring"><svg width="170" height="170" viewBox="0 0 170 170"><circle cx="85" cy="85" r="72" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="16"/><circle id="rg" cx="85" cy="85" r="72" fill="none" stroke="#F5B301" stroke-width="16" stroke-linecap="round" stroke-dasharray="452.4" stroke-dashoffset="452.4"/></svg><div><small>Sisa anggaran</small><b id="sisa"></b><small id="pct"></small></div></div>
+<div>
+<h1>Pengeluaran makan<br>November 2026</h1>
+<p class="sub">Kontrol anggaran pribadi, 80 transaksi</p>
+<div class="stats"><div><small>Total terpakai</small><b id="tot"></b></div><div><small>Rata-rata per hari</small><b id="avg"></b></div><div><small>Batas per hari</small><b id="lim"></b></div><div><small>Hari melebihi batas</small><b id="ov"></b></div></div>
+<label for="b">Target anggaran (Rp), ubah sesuai targetmu</label>
+<input id="b" type="number" value="1000000" min="0" step="50000">
+</div>
+</section>
+
+<section class="card"><h2>Menu paling sering dibeli</h2>
+<p class="sub">Jumlah pembelian dan total biaya per menu</p>
+<div id="menus"></div><p class="note" id="mnote"></p></section>
+
+<section class="card"><h2>Pengeluaran per hari</h2>
+<p class="sub">Garis putus-putus adalah batas harian. Merah berarti melewati batas.</p>
+<div class="scroll"><div class="days" id="days"></div><div class="lab" id="lab"></div></div></section>
+
+<section class="card"><h2>Pengeluaran per kategori</h2>
+<div class="stack" id="stack"></div><div class="leg" id="leg"></div></section>
+
+<section class="card"><h2>Insight untuk keputusan</h2>
+<p class="sub">Dihitung otomatis dari datamu dan target anggaran</p>
+<ul class="ins" id="ins"></ul></section>
+</main>
+<script>
+const D=[[1, "nasi uduk", "sarapan", 10000], [1, "(tidak dirinci)", "makan siang", 13000], [1, "(tidak dirinci)", "makan malam", 13000], [2, "seblak", "cemilan", 11000], [2, "mangga", "buah", 15000], [2, "ultramilk", "minuman", 8000], [3, "bakso", "makan malam", 15000], [3, "(tidak dirinci)", "makan siang", 13000], [3, "teh solo", "minuman", 5000], [4, "kebab", "cemilan", 11000], [4, "nasi goreng", "makan siang", 10000], [4, "nasi padang", "makan malam", 13000], [5, "roti", "cemilan", 4000], [5, "nasi padang", "makan siang", 13000], [5, "ayam geprek", "makan malam", 8000], [6, "nasi uduk", "sarapan", 10000], [6, "(tidak dirinci)", "makan siang", 13000], [6, "(tidak dirinci)", "makan malam", 13000], [7, "roti", "cemilan", 4000], [7, "ultramilk", "minuman", 8000], [7, "martabak", "cemilan", 17000], [8, "bubur ayam", "sarapan", 15000], [8, "buah potong", "buah", 10000], [8, "nasi padang", "makan malam", 13000], [9, "(tidak dirinci)", "makan siang", 13000], [9, "air mineral", "minuman", 5000], [10, "roti", "cemilan", 4000], [10, "nasi padang", "makan malam", 13000], [11, "bubur ayam", "sarapan", 15000], [11, "ayam geprek", "makan siang", 15000], [11, "pecel ayam", "makan malam", 23000], [12, "nasi uduk", "sarapan", 10000], [12, "martabak", "cemilan", 17000], [13, "bubur ayam", "sarapan", 15000], [13, "mangga", "buah", 15000], [13, "(tidak dirinci)", "makan malam", 13000], [14, "kebab", "sarapan", 11000], [14, "teh solo", "minuman", 5000], [14, "pecel ayam", "makan malam", 23000], [15, "roti", "sarapan", 4000], [15, "ayam geprek", "makan siang", 13000], [15, "nasi padang", "makan malam", 13000], [16, "cimol", "cemilan", 5000], [16, "nasi goreng", "makan siang", 10000], [16, "takoyaki", "cemilan", 10000], [17, "bakso", "sarapan", 13000], [17, "dimsam", "makan siang", 15000], [17, "ayam geprek", "makan malam", 13000], [18, "sate", "sarapan", 10000], [18, "ultramilk", "cemilan", 8000], [18, "nasi padang", "makan malam", 13000], [19, "bakso", "makan siang", 13000], [19, "ayam geprek", "makan malam", 13000], [20, "nasi uduk", "sarapan", 10000], [20, "air mineral", "minuman", 5000], [20, "pecel ayam", "makan malam", 23000], [21, "roti", "sarapan", 4000], [21, "nasi padang", "makan malam", 13000], [22, "bubur ayam", "sarapan", 15000], [22, "bakso", "makan malam", 13000], [23, "dimsam", "makan siang", 15000], [23, "nasi goreng", "makan malam", 10000], [24, "nasi goreng", "sarapan", 10000], [24, "mie ayam", "makan malam", 13000], [25, "roti", "sarapan", 4000], [25, "teh solo", "minuman", 5000], [25, "nasi padang", "makan malam", 13000], [26, "mie ayam", "makan siang", 13000], [26, "ayam geprek", "makan malam", 13000], [27, "bubur ayam", "sarapan", 15000], [27, "mangga", "buah", 15000], [27, "pecel ayam", "makan malam", 23000], [28, "mie ayam", "makan siang", 13000], [28, "seblak", "makan malam", 12000], [29, "nasi uduk", "sarapan", 10000], [29, "es krim", "cemilan", 8000], [29, "nasi goreng", "makan malam", 10000], [30, "nasi kuning", "sarapan", 10000], [30, "gorengan", "cemilan", 10000], [30, "nasi padang", "makan malam", 13000]],$=id=>document.getElementById(id);
+const rp=n=>'Rp'+Math.round(n).toLocaleString('id-ID'),sum=a=>a.reduce((s,r)=>s+r[3],0),cap=s=>s[0].toUpperCase()+s.slice(1);
+const E={'nasi padang':'🍛','roti':'🍞','ayam geprek':'🍗','pecel ayam':'🍗','nasi uduk':'🍚','nasi kuning':'🍚','nasi goreng':'🍳','bubur ayam':'🥣','bakso':'🍜','mie ayam':'🍜','martabak':'🥞','mangga':'🥭','ultramilk':'🥛','teh solo':'🍵','air mineral':'💧','kebab':'🌯','seblak':'🌶️','dimsam':'🥟','es krim':'🍦','sate':'🍢','takoyaki':'🐙','cimol':'🍡','gorengan':'🍤','buah potong':'🍉'};
+const T=sum(D),dm={},mm={},cm={};
+D.forEach(r=>{dm[r[0]]=(dm[r[0]]||0)+r[3];const m=mm[r[1]]||(mm[r[1]]={n:0,s:0});m.n++;m.s+=r[3];cm[r[2]]=(cm[r[2]]||0)+r[3]});
+const ml=Object.entries(mm).filter(e=>e[0][0]!='(').sort((a,b)=>b[1].n-a[1].n||b[1].s-a[1].s),mn=ml[0][1].n,u=mm['(tidak dirinci)'];
+$('menus').innerHTML=ml.slice(0,10).map(([k,v])=>'<div class="menu"><div class="em">'+(E[k]||'🍽️')+'</div><b>'+cap(k)+'</b><div class="mb"><i style="width:'+v.n/mn*100+'%"></i></div><span>'+v.n+'x &middot; '+rp(v.s)+'</span></div>').join('');
+$('mnote').textContent=u?u.n+' transaksi hanya tercatat "makan siang/malam" tanpa nama menu, jadi tidak masuk peringkat.':'';
+const col=['#3D4FD6','#F5B301','#17A673','#E8503A','#8E5BD9','#2BA3C4'],ce=Object.entries(cm).sort((a,b)=>b[1]-a[1]);
+$('stack').innerHTML=ce.map(([k,v],i)=>'<div title="'+cap(k)+'" style="width:'+v/T*100+'%;background:'+col[i%6]+'"></div>').join('');
+$('leg').innerHTML=ce.map(([k,v],i)=>'<div><i style="background:'+col[i%6]+'"></i>'+cap(k)+'<span>'+rp(v)+' ('+Math.round(v/T*100)+'%)</span></div>').join('');
+function render(){
+  const B=Math.max(0,+$('b').value||0),L=B/30,S=B-T;
+  $('tot').textContent=rp(T);$('avg').textContent=rp(T/30);$('lim').textContent=rp(L);
+  $('sisa').textContent=rp(S);$('pct').textContent=B?(S>=0?Math.round(S/B*100)+'% tersisa':'melebihi anggaran'):'isi target';
+  $('rg').style.strokeDashoffset=452.4*(1-(B?Math.max(0,Math.min(1,S/B)):0));$('rg').style.stroke=S<0?'#FF7B66':'#F5B301';
+  const mx=Math.max(...Object.values(dm),L)*1.1;let over=0,h='',lb='';
+  for(let d=1;d<=30;d++){const v=dm[d]||0,o=L&&v>L;if(o)over++;h+='<div class="d'+(o?' o':'')+'" style="height:'+v/mx*100+'%" title="Tgl '+d+': '+rp(v)+'"></div>';lb+='<span>'+d+'</span>'}
+  $('days').innerHTML=h+(L?'<div class="lim" style="bottom:'+L/mx*100+'%"></div>':'');$('lab').innerHTML=lb;$('ov').textContent=over+' dari 30';
+  const top=Object.entries(dm).sort((a,b)=>b[1]-a[1])[0],mah=[...ml].sort((a,b)=>b[1].s/b[1].n-a[1].s/a[1].n)[0],kt=ce[0];
+  $('ins').innerHTML=[
+   '<b>'+cap(ml[0][0])+'</b> menu paling sering dibeli ('+ml[0][1].n+' kali, '+rp(ml[0][1].s)+').',
+   'Kategori terbesar: <b>'+cap(kt[0])+'</b>, '+Math.round(kt[1]/T*100)+'% dari total pengeluaran.',
+   'Pengeluaran tertinggi terjadi tanggal <b>'+top[0]+'</b> ('+rp(top[1])+'). Menu termahal per porsi: <b>'+cap(mah[0])+'</b> ('+rp(mah[1].s/mah[1].n)+').',
+   B?(S>=0?'Anggaran masih aman, sisa '+rp(S)+'. Kamu bisa menambah sampai '+rp(S/30)+' per hari tanpa melewati target.':'<span class="bad">Anggaran terlampaui '+rp(-S)+'. Kurangi pengeluaran di kategori '+cap(kt[0])+'.</span>'):'Isi target anggaran untuk melihat rekomendasi.'
+  ].map(t=>'<li>'+t+'</li>').join('');
+}
+$('b').addEventListener('input',render);render();
+</script>
+</body>
+</html>
